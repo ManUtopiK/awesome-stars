@@ -141,6 +141,41 @@ class RenderRules(unittest.TestCase):
         self.assertIn(f'- [a/r](https://github.com/a/r) - {expected}\n', output)
 
 
+class RenderLists(unittest.TestCase):
+    def test_lists_table_counts_each_repository_in_every_list_it_sits_in(self):
+        stars = [star_entry(node(name)) for name in ('a/x', 'a/y', 'a/z')]
+        stars[0]['lists'] = ['ai', 'md']
+        stars[1]['lists'] = ['ai']
+        lists = [
+            {'slug': 'ai', 'name': '🤖 ai', 'description': 'Agents | <LLM>'},
+            {'slug': 'md', 'name': '⬇️ md', 'description': None},
+            {'slug': 'empty', 'name': 'empty', 'description': 'Nothing\nyet'},
+        ]
+
+        output = render(stars, set(), 'me', lists=lists).decode()
+
+        expected = (
+            '## Lists\n'
+            '\n'
+            '2 of these 3 stars are sorted into 3 lists, and a repository can sit in several of them.\n'
+            '\n'
+            '| List | Stars | Description |\n'
+            '| --- | ---: | --- |\n'
+            '| [🤖 ai](https://github.com/stars/me/lists/ai) | 2 | Agents \\| &lt;LLM&gt; |\n'
+            '| [⬇️ md](https://github.com/stars/me/lists/md) | 1 |  |\n'
+            '| [empty](https://github.com/stars/me/lists/empty) | 0 | Nothing yet |\n'
+            '\n'
+            '## Contents\n'
+            '\n'
+            '- [Lists](#lists)\n'
+            '- [Others](#others)\n'
+        )
+        self.assertIn(expected, output)
+
+    def test_no_lists_no_table(self):
+        self.assertNotIn('## Lists', rendered([node('a/r', 'Go')]).decode())
+
+
 class PopularTopics(unittest.TestCase):
     def test_fresh_counts_override_the_previous_set(self):
         nodes = [node('a/r', topics=[('cli', 501), ('was-popular', 500)])]
@@ -502,6 +537,7 @@ class Update(unittest.TestCase):
             topics = (Path(directory) / 'topics.md').read_text()
             stars = json.loads((Path(directory) / 'stars.json').read_text())
         self.assertIn('## Go \n', readme)
+        self.assertIn('| [🖱️ cli](https://github.com/stars/me/lists/cli) | 1 |  |\n', readme)
         self.assertIn('## cli \n', topics)
         self.assertEqual(stars['lists'][0]['name'], '🖱️ cli')
         self.assertEqual([(s['name'], s['lists']) for s in stars['stars']], [('a/r', ['cli'])])
