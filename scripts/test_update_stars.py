@@ -1,9 +1,19 @@
+import datetime
 import json
 import tempfile
 import unittest
 from pathlib import Path
 
-from update_stars import FetchError, fetch_lists, fetch_stars, render, to_json, update
+from update_stars import (
+    FetchError,
+    fetch_lists,
+    fetch_stars,
+    popular_topics,
+    render,
+    star_entry,
+    to_json,
+    update,
+)
 
 HEADER = (
     '<!--lint disable awesome-contributing awesome-license awesome-list-item match-punctuation '
@@ -55,6 +65,11 @@ def node(name, language=None, topics=(), description='Desc', private=False, **fi
     }
 
 
+def rendered(nodes, by_topic=False):
+    stars = [star_entry(n) for n in nodes]
+    return render(stars, popular_topics(nodes), 'me', by_topic=by_topic)
+
+
 class RenderByLanguage(unittest.TestCase):
     def test_groups_by_language_sorted_keeping_star_order(self):
         nodes = [
@@ -84,7 +99,7 @@ class RenderByLanguage(unittest.TestCase):
             '\n'
         ) + FOOTER
 
-        self.assertEqual(render(nodes, 'me').decode(), expected)
+        self.assertEqual(rendered(nodes).decode(), expected)
 
 
 class RenderRules(unittest.TestCase):
@@ -115,25 +130,26 @@ class RenderRules(unittest.TestCase):
             '\n'
         ) + FOOTER
 
-        self.assertEqual(render(nodes, 'me', by_topic=True).decode(), expected)
-
-    def test_skips_private_repositories(self):
-        output = render([node('a/secret', 'Go', private=True), node('a/open', 'Go')], 'me')
-
-        self.assertNotIn(b'a/secret', output)
-        self.assertIn(b'a/open', output)
+        self.assertEqual(rendered(nodes, by_topic=True).decode(), expected)
 
     def test_sanitizes_descriptions(self):
         description = '  <b>\nx' + 'y' * 300
-        output = render([node('a/r', 'Go', description=description)], 'me').decode()
+        output = rendered([node('a/r', 'Go', description=description)]).decode()
 
         # Escaping and newline removal happen before stripping and truncating to 200 chars.
         expected = '&lt;b&gt;x' + 'y' * 190
         self.assertIn(f'- [a/r](https://github.com/a/r) - {expected}\n', output)
 
 
+class PopularTopics(unittest.TestCase):
+    def test_fresh_counts_override_the_previous_set(self):
+        nodes = [node('a/r', topics=[('cli', 501), ('was-popular', 500)])]
+
+        self.assertEqual(popular_topics(nodes, ['was-popular', 'kept']), {'cli', 'kept'})
+
+
 class StarsJson(unittest.TestCase):
-    def test_lists_then_one_public_star_per_line_with_raw_values(self):
+    def test_state_then_one_list_topic_and_star_per_line_with_raw_values(self):
         nodes = [
             node(
                 'a/full',
@@ -149,17 +165,28 @@ class StarsJson(unittest.TestCase):
                 createdAt='2026-01-01T00:00:00Z',
                 pushedAt='2026-02-01T00:00:00Z',
             ),
-            node('a/secret', private=True),
             node('a/bare', description=None, homepageUrl=''),
         ]
-        lists = [{'slug': 'ai', 'name': '🤖 ai', 'description': 'Agents'}]
-
-        output = to_json(nodes, lists, {'a/full': ['ai'], 'a/secret': ['ai']})
+        stars = [star_entry(n) for n in nodes]
+        stars[0]['lists'] = ['ai']
+        state = {
+            'fullRefreshAt': '2026-12-01T00:30:00+00:00',
+            'totalCount': 3,
+            'lists': [{'slug': 'ai', 'name': '🤖 ai', 'description': 'Agents'}],
+            'popularTopics': {'web', 'cli'},
+            'stars': stars,
+        }
 
         expected = (
             '{\n'
+            '  "fullRefreshAt": "2026-12-01T00:30:00+00:00",\n'
+            '  "totalCount": 3,\n'
             '  "lists": [\n'
             '    {"slug": "ai", "name": "🤖 ai", "description": "Agents"}\n'
+            '  ],\n'
+            '  "popularTopics": [\n'
+            '    "cli",\n'
+            '    "web"\n'
             '  ],\n'
             '  "stars": [\n'
             '    {"name": "a/full", "url": "https://github.com/a/full", "description": "  <b>x\\n", '
@@ -174,15 +201,19 @@ class StarsJson(unittest.TestCase):
             '  ]\n'
             '}\n'
         )
-        self.assertEqual(output.decode(), expected)
+        self.assertEqual(to_json(state).decode(), expected)
+        self.assertEqual(json.loads(to_json(state))['stars'], stars)
 
 
-def page(nodes, next_cursor=None):
+def page(nodes, next_cursor=None, total=None):
     body = {
         'data': {
             'user': {
                 'starredRepositories': {
-                    'edges': [{'starredAt': STARRED_AT, 'node': n} for n in nodes],
+                    'totalCount': len(nodes) if total is None else total,
+                    'edges': [
+                        {'starredAt': n.get('starredAt', STARRED_AT), 'node': n} for n in nodes
+                    ],
                     'pageInfo': {'endCursor': next_cursor, 'hasNextPage': next_cursor is not None},
                 }
             }
@@ -210,18 +241,36 @@ class FetchStars(unittest.TestCase):
     def setUp(self):
         self.sleeps = []
 
-    def fetch(self, github):
-        return fetch_stars('me', github, sleep=self.sleeps.append)
+    def fetch(self, github, known=None):
+        return fetch_stars('me', github, sleep=self.sleeps.append, known=known)[0]
 
     def test_follows_cursors_until_the_last_page(self):
-        github = FakeGitHub(page([{'id': 1}], 'c1'), page([{'id': 2}]))
+        github = FakeGitHub(page([{'id': 1}], 'c1', total=2), page([{'id': 2}], total=2))
 
         self.assertEqual(
-            self.fetch(github),
-            [{'id': 1, 'starredAt': STARRED_AT}, {'id': 2, 'starredAt': STARRED_AT}],
+            fetch_stars('me', github, sleep=self.sleeps.append),
+            ([{'id': 1, 'starredAt': STARRED_AT}, {'id': 2, 'starredAt': STARRED_AT}], 2),
         )
         self.assertEqual([v['after'] for v in github.variables], [None, 'c1'])
         self.assertEqual(self.sleeps, [])
+
+    def test_stops_at_the_first_known_star(self):
+        github = FakeGitHub(
+            page([{'nameWithOwner': 'a/new'}], 'c1'),
+            page([{'nameWithOwner': 'a/old'}, {'nameWithOwner': 'a/older'}], 'c2'),
+        )
+
+        nodes = self.fetch(github, known={'a/old': STARRED_AT, 'a/older': STARRED_AT})
+
+        self.assertEqual([n['nameWithOwner'] for n in nodes], ['a/new'])
+        self.assertEqual(len(github.variables), 2)
+
+    def test_a_restarred_repository_counts_as_new(self):
+        github = FakeGitHub(page([{'nameWithOwner': 'a/x'}, {'nameWithOwner': 'a/y'}]))
+
+        nodes = self.fetch(github, known={'a/x': '2020-01-01T00:00:00Z', 'a/y': STARRED_AT})
+
+        self.assertEqual([n['nameWithOwner'] for n in nodes], ['a/x'])
 
     def test_retries_gateway_errors_and_network_failures_on_the_same_page(self):
         github = FakeGitHub(
@@ -333,7 +382,113 @@ class FetchLists(unittest.TestCase):
         self.assertEqual(sleeps, [5])
 
 
+NOW = datetime.datetime(2026, 12, 10, 0, 30, tzinfo=datetime.timezone.utc)
+NEW = '2026-12-09T12:00:00Z'
+
+
+def previous_json(directory, refreshed=NOW - datetime.timedelta(days=1), total=3):
+    old = star_entry(node('a/old', 'Go', topics=[('cli', 900)]))
+    older = star_entry(node('a/older', 'Rust'))
+    state = {
+        'fullRefreshAt': refreshed.isoformat(),
+        'totalCount': total,
+        'lists': [],
+        'popularTopics': ['cli'],
+        'stars': [old, older],
+    }
+    (directory / 'stars.json').write_bytes(to_json(state))
+
+
+class Incremental(unittest.TestCase):
+    def setUp(self):
+        self.directory = Path(self.enterContext(tempfile.TemporaryDirectory()))
+
+    def run_update(self, github, **kwargs):
+        update('me', github, self.directory, sleep=lambda _: None, now=NOW, **kwargs)
+        return json.loads((self.directory / 'stars.json').read_text())
+
+    def test_fetches_only_new_stars_and_keeps_the_others(self):
+        previous_json(self.directory)
+        github = FakeGitHub(
+            page(
+                [
+                    node('a/new', 'Go', topics=[('web', 900)], starredAt=NEW),
+                    node('a/hidden', private=True, starredAt=NEW),
+                    node('a/old', 'Go'),
+                ],
+                'c1',
+                total=5,
+            ),
+            lists_page({'id': 'L1', 'slug': 'go', 'name': 'go', 'description': None}),
+            items_page(['a/older']),
+        )
+
+        stars = self.run_update(github)
+
+        self.assertEqual(
+            [(s['name'], s['lists']) for s in stars['stars']],
+            [('a/new', []), ('a/old', []), ('a/older', ['go'])],
+        )
+        self.assertEqual(stars['totalCount'], 5)
+        self.assertEqual(stars['popularTopics'], ['cli', 'web'])
+        self.assertEqual(stars['fullRefreshAt'], '2026-12-09T00:30:00+00:00')
+        self.assertEqual(len(github.answers), 0)
+        topics = (self.directory / 'topics.md').read_text()
+        self.assertIn('## web \n\n- [a/new]', topics)
+        self.assertIn('## cli \n\n- [a/old]', topics)
+
+    def test_a_removed_star_triggers_a_full_refresh(self):
+        previous_json(self.directory)
+        github = FakeGitHub(
+            page([node('a/new', starredAt=NEW), node('a/old')], total=3),
+            page([node('a/new', starredAt=NEW), node('a/old')], total=3),
+            lists_page(),
+        )
+
+        stars = self.run_update(github)
+
+        self.assertEqual([s['name'] for s in stars['stars']], ['a/new', 'a/old'])
+        self.assertEqual(stars['fullRefreshAt'], NOW.isoformat())
+        self.assertEqual([v['after'] for v in github.variables[:2]], [None, None])
+
+    def test_a_week_old_cache_triggers_a_full_refresh(self):
+        previous_json(self.directory, refreshed=NOW - datetime.timedelta(days=7))
+        github = FakeGitHub(page([node('a/old')], 'c1', total=2), page([node('a/older')]), lists_page())
+
+        stars = self.run_update(github)
+
+        self.assertEqual([s['name'] for s in stars['stars']], ['a/old', 'a/older'])
+        self.assertEqual(stars['fullRefreshAt'], NOW.isoformat())
+
+    def test_full_flag_ignores_the_cache(self):
+        previous_json(self.directory)
+        github = FakeGitHub(page([node('a/old')], 'c1', total=2), page([node('a/older')]), lists_page())
+
+        stars = self.run_update(github, full=True)
+
+        self.assertEqual(len(github.variables), 3)
+        self.assertEqual(stars['fullRefreshAt'], NOW.isoformat())
+
+    def test_a_legacy_json_triggers_a_full_refresh(self):
+        (self.directory / 'stars.json').write_text('{"lists": [], "stars": []}')
+        github = FakeGitHub(page([node('a/r')]), lists_page())
+
+        stars = self.run_update(github)
+
+        self.assertEqual([s['name'] for s in stars['stars']], ['a/r'])
+
+
 class Update(unittest.TestCase):
+    def test_skips_private_repositories(self):
+        github = FakeGitHub(page([node('a/secret', 'Go', private=True), node('a/open', 'Go')]), lists_page())
+        with tempfile.TemporaryDirectory() as directory:
+            update('me', github, Path(directory), sleep=lambda _: None)
+
+            for name in ('README.md', 'topics.md', 'stars.json'):
+                output = (Path(directory) / name).read_text()
+                self.assertNotIn('a/secret', output)
+                self.assertIn('a/open', output)
+
     def test_writes_markdown_lists_and_json(self):
         github = FakeGitHub(
             page([node('a/r', 'Go', topics=[('cli', 900)])]),

@@ -1,29 +1,44 @@
-name: update awesome-stars
+name: Update awesome-stars
+
 on:
-  workflow_dispatch:
   schedule:
-  - cron: 30 0 * * *
+    - cron: '30 0 * * *'
+  workflow_dispatch:
+    inputs:
+      full:
+        description: Refetch every star instead of only the new ones
+        type: boolean
+        default: false
+
 permissions:
   contents: write
+
+# Two runs at once would both commit on top of the same stars.json.
+concurrency:
+  group: ${{ github.workflow }}
+
 jobs:
-  awesome-stars:
-    name: update awesome-stars
+  update:
+    name: Update awesome-stars
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
-    - uses: actions/checkout@v7
-    - name: Set up Python
-      uses: actions/setup-python@v7
-      with:
-        python-version: '3.x'
-    - name: generate README.md, topics.md and stars.json
-      env:
-        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        STARS_USER: ${{ github.repository_owner }}
-      run: python scripts/update_stars.py
-    - name: commit changes
-      run: |
-        git config user.name 'github-actions[bot]'
-        git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-        git add README.md topics.md stars.json
-        git diff --cached --quiet || { git commit -m 'awesome-stars update by github actions cron'; git push; }
+      - uses: actions/checkout@v7
+
+      # The script only needs the standard library: the runner's Python is enough.
+      - name: Test the generator
+        run: python3 -m unittest discover --start-directory scripts
+
+      - name: Generate README.md, topics.md and stars.json
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          STARS_USER: ${{ github.repository_owner }}
+          FULL_REFRESH: ${{ inputs.full }}
+        run: python3 scripts/update_stars.py
+
+      - name: Commit changes
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md topics.md stars.json
+          git diff --cached --quiet || { git commit -m 'awesome-stars update by github actions cron'; git push; }

@@ -1,6 +1,11 @@
 #!/usr/bin/env python3
-"""Generate README.md, topics.md and stars.json from the GitHub stars and star lists of a user."""
+"""Generate README.md, topics.md and stars.json from the GitHub stars and star lists of a user.
 
+stars.json doubles as the cache: a run only fetches the stars added since the previous one,
+and refetches everything once a week, or as soon as a star seems to have been removed.
+"""
+
+import datetime
 import http.client
 import json
 import os
@@ -20,11 +25,13 @@ MAX_DELAY = 300
 RATE_LIMIT_MIN_DELAY = 60
 TOPIC_MIN_STARS = 500
 DESCRIPTION_LIMIT = 200
+FULL_REFRESH_EVERY = datetime.timedelta(days=7)
 
 STARS_QUERY = '''
 query ($username: String!, $first: Int!, $after: String) {
   user(login: $username) {
     starredRepositories(first: $first, after: $after, orderBy: {direction: DESC, field: STARRED_AT}) {
+      totalCount
       edges {
         starredAt
         node {
@@ -147,16 +154,28 @@ def _read_page_with_retries(post, query, variables, sleep):
             sleep(delay)
 
 
-def fetch_stars(username, post, sleep=time.sleep):
+def fetch_stars(username, post, sleep=time.sleep, known=None):
+    """Return the stars, newest first, and the star count GitHub reports.
+
+    With `known` (repository name -> starredAt), stop at the first star already in it:
+    every star after it is older, so it is known too.
+    """
     nodes = []
+    total = None
     after = None
     while True:
         variables = {'username': username, 'first': PAGE_SIZE, 'after': after}
         data = _read_page_with_retries(post, STARS_QUERY, variables, sleep)
         stars = data['user']['starredRepositories']
-        nodes.extend({**edge['node'], 'starredAt': edge['starredAt']} for edge in stars['edges'])
+        if total is None:
+            total = stars['totalCount']
+        for edge in stars['edges']:
+            node = {**edge['node'], 'starredAt': edge['starredAt']}
+            if known is not None and known.get(node['nameWithOwner']) == node['starredAt']:
+                return nodes, total
+            nodes.append(node)
         if not stars['pageInfo']['hasNextPage']:
-            return nodes
+            return nodes, total
         after = stars['pageInfo']['endCursor']
         if len(nodes) % 1500 == 0:
             print(f'{len(nodes)} stars fetched', file=sys.stderr, flush=True)
@@ -207,26 +226,31 @@ def _language(node):
     return edges[0]['node']['name'] if edges else None
 
 
-def _topics(node):
-    return [
-        item['topic']['name']
-        for item in node['repositoryTopics']['nodes']
-        if item['topic']['stargazerCount'] > TOPIC_MIN_STARS
-    ]
+def popular_topics(nodes, popular=()):
+    """Update the set of topics with more than TOPIC_MIN_STARS stars from fresh nodes."""
+    popular = set(popular)
+    for node in nodes:
+        for item in node['repositoryTopics']['nodes']:
+            if item['topic']['stargazerCount'] > TOPIC_MIN_STARS:
+                popular.add(item['topic']['name'])
+            else:
+                popular.discard(item['topic']['name'])
+    return popular
 
 
-def _description(node):
-    text = (node['description'] or '').replace('>', '&gt;').replace('<', '&lt;')
+def _description(star):
+    text = (star['description'] or '').replace('>', '&gt;').replace('<', '&lt;')
     return text.replace('\n', '').strip()[:DESCRIPTION_LIMIT]
 
 
-def render(nodes, username, by_topic=False):
+def render(stars, popular, username, by_topic=False):
     groups = {}
-    for node in nodes:
-        if node['isPrivate']:
-            continue
-        categories = (_topics(node) or ['others']) if by_topic else [_language(node) or 'Others']
-        entry = f"- [{node['nameWithOwner']}]({node['url']}) - {_description(node)}\n"
+    for star in stars:
+        if by_topic:
+            categories = [topic for topic in star['topics'] if topic in popular] or ['others']
+        else:
+            categories = [star['language'] or 'Others']
+        entry = f"- [{star['name']}]({star['url']}) - {_description(star)}\n"
         for category in categories:
             groups.setdefault(category, []).append(entry)
 
@@ -244,7 +268,7 @@ def render(nodes, username, by_topic=False):
     return ''.join(lines).encode()
 
 
-def _star_entry(node, memberships):
+def star_entry(node):
     return {
         'name': node['nameWithOwner'],
         'url': node['url'],
@@ -252,7 +276,7 @@ def _star_entry(node, memberships):
         'homepage': node['homepageUrl'] or None,
         'language': _language(node),
         'topics': [item['topic']['name'] for item in node['repositoryTopics']['nodes']],
-        'lists': memberships.get(node['nameWithOwner'], []),
+        'lists': [],
         'stars': node['stargazerCount'],
         'forks': node['forkCount'],
         'license': (node['licenseInfo'] or {}).get('spdxId'),
@@ -264,32 +288,93 @@ def _star_entry(node, memberships):
     }
 
 
-def to_json(nodes, lists, memberships):
-    """One entry per line, so the daily commits show which stars changed."""
+def to_json(state):
+    """One entry per line, so the commits show which stars changed."""
 
     def block(entries):
         return ',\n'.join('    ' + json.dumps(entry, ensure_ascii=False) for entry in entries)
 
-    stars = [_star_entry(node, memberships) for node in nodes if not node['isPrivate']]
-    text = f'{{\n  "lists": [\n{block(lists)}\n  ],\n  "stars": [\n{block(stars)}\n  ]\n}}\n'
+    head = {key: state[key] for key in ('fullRefreshAt', 'totalCount')}
+    text = (
+        '{\n'
+        + ''.join(f'  {json.dumps(key)}: {json.dumps(value)},\n' for key, value in head.items())
+        + f'  "lists": [\n{block(state["lists"])}\n  ],\n'
+        + f'  "popularTopics": [\n{block(sorted(state["popularTopics"]))}\n  ],\n'
+        + f'  "stars": [\n{block(state["stars"])}\n  ]\n'
+        + '}\n'
+    )
     return text.encode()
 
 
-def update(username, post, directory, sleep=time.sleep):
-    nodes = fetch_stars(username, post, sleep)
-    print(f'{len(nodes)} stars fetched in total', file=sys.stderr, flush=True)
+def load_previous(path, now):
+    """The previous stars.json, or None when a full refresh is due."""
+    try:
+        previous = json.loads(path.read_text())
+        refreshed = datetime.datetime.fromisoformat(previous['fullRefreshAt'])
+        previous['totalCount'], previous['popularTopics'], previous['stars']
+        due = now - refreshed >= FULL_REFRESH_EVERY
+    except (OSError, ValueError, KeyError, TypeError):
+        return None
+    return None if due else previous
+
+
+def _log(message):
+    print(message, file=sys.stderr, flush=True)
+
+
+def fetch_incremental(username, post, sleep, previous):
+    """The stars merged with the previous ones, or None when one of them may have been removed."""
+    known = {star['name']: star['starredAt'] for star in previous['stars']}
+    nodes, total = fetch_stars(username, post, sleep, known=known)
+    added = sum(node['nameWithOwner'] not in known for node in nodes)
+    if total != previous['totalCount'] + added:
+        _log(f'GitHub reports {total} stars, {previous["totalCount"] + added} expected: full refresh')
+        return None
+    _log(f'{len(nodes)} new stars fetched')
+    fresh = [star_entry(node) for node in nodes if not node['isPrivate']]
+    names = {star['name'] for star in fresh}
+    return {
+        'fullRefreshAt': previous['fullRefreshAt'],
+        'totalCount': total,
+        'popularTopics': popular_topics(nodes, previous['popularTopics']),
+        'stars': fresh + [star for star in previous['stars'] if star['name'] not in names],
+    }
+
+
+def fetch_full(username, post, sleep, now):
+    nodes, total = fetch_stars(username, post, sleep)
+    _log(f'{len(nodes)} stars fetched in total')
+    return {
+        'fullRefreshAt': now.isoformat(timespec='seconds'),
+        'totalCount': total,
+        'popularTopics': popular_topics(nodes),
+        'stars': [star_entry(node) for node in nodes if not node['isPrivate']],
+    }
+
+
+def update(username, post, directory, sleep=time.sleep, full=False, now=None):
+    now = now or datetime.datetime.now(datetime.timezone.utc)
+    path = directory / 'stars.json'
+    previous = None if full else load_previous(path, now)
+    state = previous and fetch_incremental(username, post, sleep, previous)
+    if state is None:
+        state = fetch_full(username, post, sleep, now)
     lists, memberships = fetch_lists(username, post, sleep)
-    print(f'{len(lists)} lists fetched', file=sys.stderr, flush=True)
+    _log(f'{len(lists)} lists fetched')
+    state['lists'] = lists
+    state['stars'] = [{**star, 'lists': memberships.get(star['name'], [])} for star in state['stars']]
     # Write only once everything is fetched, so a failure never publishes partial data.
-    (directory / 'README.md').write_bytes(render(nodes, username))
-    (directory / 'topics.md').write_bytes(render(nodes, username, by_topic=True))
-    (directory / 'stars.json').write_bytes(to_json(nodes, lists, memberships))
+    stars, popular = state['stars'], state['popularTopics']
+    (directory / 'README.md').write_bytes(render(stars, popular, username))
+    (directory / 'topics.md').write_bytes(render(stars, popular, username, by_topic=True))
+    path.write_bytes(to_json(state))
 
 
 def main():
     directory = Path(sys.argv[1]) if len(sys.argv) > 1 else Path.cwd()
+    full = os.environ.get('FULL_REFRESH') == 'true'
     try:
-        update(os.environ['STARS_USER'], github_post(os.environ['GITHUB_TOKEN']), directory)
+        update(os.environ['STARS_USER'], github_post(os.environ['GITHUB_TOKEN']), directory, full=full)
     except FetchError as error:
         sys.exit(f'Error: {error}')
 
