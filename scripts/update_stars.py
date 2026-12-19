@@ -39,6 +39,8 @@ query ($username: String!, $first: Int!, $after: String) {
           description
           url
           homepageUrl
+          openGraphImageUrl
+          usesCustomOpenGraphImage
           stargazerCount
           forkCount
           isArchived
@@ -309,6 +311,8 @@ def star_entry(node):
         'url': node['url'],
         'description': node['description'],
         'homepage': node['homepageUrl'] or None,
+        # GitHub's generated card has a URL that changes over time: keep only the author's image.
+        'image': node['openGraphImageUrl'] if node['usesCustomOpenGraphImage'] else None,
         'language': _language(node),
         'topics': [item['topic']['name'] for item in node['repositoryTopics']['nodes']],
         'lists': [],

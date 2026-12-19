@@ -53,6 +53,8 @@ def node(name, language=None, topics=(), description='Desc', private=False, **fi
             'nodes': [{'topic': {'name': t, 'stargazerCount': stars}} for t, stars in topics]
         },
         'homepageUrl': None,
+        'openGraphImageUrl': f'https://opengraph.githubassets.com/hash/{name}',
+        'usesCustomOpenGraphImage': False,
         'stargazerCount': 0,
         'forkCount': 0,
         'isArchived': False,
@@ -192,6 +194,8 @@ class StarsJson(unittest.TestCase):
                 topics=[('ai', 10), ('cli', 900)],
                 description='  <b>x\n',
                 homepageUrl='https://x.dev',
+                openGraphImageUrl='https://repository-images.githubusercontent.com/1/abc',
+                usesCustomOpenGraphImage=True,
                 stargazerCount=42,
                 forkCount=3,
                 isArchived=True,
@@ -225,12 +229,13 @@ class StarsJson(unittest.TestCase):
             '  ],\n'
             '  "stars": [\n'
             '    {"name": "a/full", "url": "https://github.com/a/full", "description": "  <b>x\\n", '
-            '"homepage": "https://x.dev", "language": "Rust", "topics": ["ai", "cli"], "lists": ["ai"], '
+            '"homepage": "https://x.dev", "image": "https://repository-images.githubusercontent.com/1/abc", '
+            '"language": "Rust", "topics": ["ai", "cli"], "lists": ["ai"], '
             '"stars": 42, "forks": 3, "license": "MIT", "archived": true, "fork": true, '
             '"createdAt": "2026-01-01T00:00:00Z", "pushedAt": "2026-02-01T00:00:00Z", '
             '"starredAt": "2026-11-01T00:00:00Z"},\n'
             '    {"name": "a/bare", "url": "https://github.com/a/bare", "description": null, '
-            '"homepage": null, "language": null, "topics": [], "lists": [], '
+            '"homepage": null, "image": null, "language": null, "topics": [], "lists": [], '
             '"stars": 0, "forks": 0, "license": null, "archived": false, "fork": false, '
             '"createdAt": "C", "pushedAt": "P", "starredAt": "2026-11-01T00:00:00Z"}\n'
             '  ]\n'
