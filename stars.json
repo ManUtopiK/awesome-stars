@@ -1,6 +1,6 @@
 {
   "fullRefreshAt": "2026-12-19T23:04:43+00:00",
-  "totalCount": 17426,
+  "totalCount": 17429,
   "lists": [
     {"slug": "md", "name": "⬇️ md", "description": "Related to markdown"},
     {"slug": "ai", "name": "🤖 ai", "description": "All about AI, Agents, Harness, LLM, A2A..."},
@@ -409,6 +409,9 @@
     "zsh"
   ],
   "stars": [
+    {"name": "rothgar/awesome-tmux", "url": "https://github.com/rothgar/awesome-tmux", "description": "A list of awesome resources for tmux", "homepage": null, "image": "https://repository-images.githubusercontent.com/55387399/9922710a-0785-44e4-8746-ebb8e8b64924", "language": null, "topics": ["awesome", "awesome-list", "tmux"], "lists": [], "stars": 10513, "forks": 473, "license": null, "archived": false, "fork": false, "createdAt": "2016-04-04T05:33:34Z", "pushedAt": "2026-11-24T07:37:16Z", "starredAt": "2026-12-19T23:13:32Z"},
+    {"name": "steven2358/awesome-generative-ai", "url": "https://github.com/steven2358/awesome-generative-ai", "description": "A curated list of modern Generative Artificial Intelligence projects and services", "homepage": null, "image": null, "language": null, "topics": ["ai", "artificial-intelligence", "awesome-list", "generative-ai", "generative-art", "large-language-models", "llm", "awesome"], "lists": [], "stars": 12906, "forks": 2911, "license": "CC0-1.0", "archived": false, "fork": false, "createdAt": "2022-10-20T11:18:17Z", "pushedAt": "2026-12-19T22:58:24Z", "starredAt": "2026-12-19T23:12:59Z"},
+    {"name": "pluja/awesome-privacy", "url": "https://github.com/pluja/awesome-privacy", "description": "Awesome Privacy - A curated list of services and alternatives that respect your privacy because PRIVACY MATTERS.", "homepage": "https://awesomeprivacy.org/", "image": "https://repository-images.githubusercontent.com/319261190/adba7b51-8e0d-4488-9b96-0b7502e06a8e", "language": "TypeScript", "topics": ["privacy", "alternatives", "awesome", "list", "apps", "services", "awesome-list", "degoogle", "gafam"], "lists": [], "stars": 20510, "forks": 1344, "license": "CC0-1.0", "archived": false, "fork": false, "createdAt": "2020-12-07T09:02:48Z", "pushedAt": "2026-12-15T05:11:53Z", "starredAt": "2026-12-19T23:12:15Z"},
     {"name": "anomalyco/rune", "url": "https://github.com/anomalyco/rune", "description": "Rune: Native UI framework", "homepage": null, "language": "Rust", "topics": [], "lists": [], "stars": 12858, "forks": 580, "license": "MIT", "archived": false, "fork": false, "createdAt": "2026-10-22T05:51:40Z", "pushedAt": "2026-12-19T23:00:50Z", "starredAt": "2026-12-18T17:35:18Z"},
     {"name": "portable-markdown/pmd-rs", "url": "https://github.com/portable-markdown/pmd-rs", "description": "The reference implementation of Portable Markdown (PMD) in Rust", "homepage": null, "language": "Rust", "topics": [], "lists": ["md"], "stars": 467, "forks": 20, "license": "MIT", "archived": false, "fork": false, "createdAt": "2026-12-11T18:45:28Z", "pushedAt": "2026-12-18T19:10:37Z", "starredAt": "2026-12-18T11:57:11Z"},
     {"name": "portable-markdown/spec", "url": "https://github.com/portable-markdown/spec", "description": "The specification of Portable Markdown (PMD), a document format in one text file", "homepage": null, "language": null, "topics": [], "lists": ["md"], "stars": 314, "forks": 6, "license": "MIT", "archived": false, "fork": false, "createdAt": "2026-12-11T18:42:43Z", "pushedAt": "2026-12-18T16:28:38Z", "starredAt": "2026-12-18T11:56:46Z"},

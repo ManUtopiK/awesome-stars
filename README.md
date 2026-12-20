@@ -5,7 +5,7 @@
 
 ## Lists
 
-4129 of these 17426 stars are sorted into 32 lists, and a repository can sit in several of them.
+4129 of these 17429 stars are sorted into 32 lists, and a repository can sit in several of them.
 
 | List | Stars | Description |
 | --- | ---: | --- |
@@ -7617,6 +7617,8 @@
 
 ## Others 
 
+- [rothgar/awesome-tmux](https://github.com/rothgar/awesome-tmux) - A list of awesome resources for tmux
+- [steven2358/awesome-generative-ai](https://github.com/steven2358/awesome-generative-ai) - A curated list of modern Generative Artificial Intelligence projects and services
 - [portable-markdown/spec](https://github.com/portable-markdown/spec) - The specification of Portable Markdown (PMD), a document format in one text file
 - [lgg/awesome-keepass](https://github.com/lgg/awesome-keepass) - Curated list of KeePass-related projects
 - [QwenLM/Qwen-SVG](https://github.com/QwenLM/Qwen-SVG) - 
@@ -11599,6 +11601,7 @@
 
 ## TypeScript 
 
+- [pluja/awesome-privacy](https://github.com/pluja/awesome-privacy) - Awesome Privacy - A curated list of services and alternatives that respect your privacy because PRIVACY MATTERS.
 - [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) - The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.
 - [zuplo/zudoku](https://github.com/zuplo/zudoku) - Framework for building high quality, interactive API documentation.
 - [stackblitz/query-new](https://github.com/stackblitz/query-new) - query: open source analytics agent
