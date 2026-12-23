@@ -5,7 +5,7 @@
 
 ## Lists
 
-4136 of these 17435 stars are sorted into 32 lists, and a repository can sit in several of them.
+4135 of these 17435 stars are sorted into 32 lists, and a repository can sit in several of them.
 
 | List | Stars | Description |
 | --- | ---: | --- |
@@ -18,7 +18,7 @@
 | [⬇️ md](https://github.com/stars/ManUtopiK/lists/md) | 206 | Related to markdown |
 | [🐧linux](https://github.com/stars/ManUtopiK/lists/linux) | 87 | ... of course |
 | [👓 vue](https://github.com/stars/ManUtopiK/lists/vue) | 192 | .js |
-| [💚 nuxt](https://github.com/stars/ManUtopiK/lists/nuxt) | 405 | Good nuxt packages |
+| [💚 nuxt](https://github.com/stars/ManUtopiK/lists/nuxt) | 404 | Good nuxt packages |
 | [📈 growth hacking](https://github.com/stars/ManUtopiK/lists/growth-hacking) | 48 |  |
 | [🧰 ide](https://github.com/stars/ManUtopiK/lists/ide) | 61 | code editor |
 | [🦀 rust](https://github.com/stars/ManUtopiK/lists/rust) | 77 | Shiny rust code |
@@ -33,8 +33,8 @@
 | [🧪 test](https://github.com/stars/ManUtopiK/lists/test) | 59 | Testing, always... |
 | [🪃 ci](https://github.com/stars/ManUtopiK/lists/ci) | 28 | Continuous integration |
 | [🕸️ webext](https://github.com/stars/ManUtopiK/lists/webext) | 44 | Extensions web |
-| [🔝 #top](https://github.com/stars/ManUtopiK/lists/top) | 268 | Best tools by niche |
-| [🖱️ cli](https://github.com/stars/ManUtopiK/lists/cli) | 162 | Command line tools |
+| [🔝 #top](https://github.com/stars/ManUtopiK/lists/top) | 267 | Best tools by niche |
+| [🖱️ cli](https://github.com/stars/ManUtopiK/lists/cli) | 161 | Command line tools |
 | [🌎 civicTech](https://github.com/stars/ManUtopiK/lists/civictech) | 102 | to build a democracy for the 21st century |
 | [☸️ gql](https://github.com/stars/ManUtopiK/lists/gql) | 30 | Libs and tools for graphQL API |
 | [🪙 crypto](https://github.com/stars/ManUtopiK/lists/crypto) | 62 | 1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa |
