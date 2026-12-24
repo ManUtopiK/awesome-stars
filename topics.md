@@ -5,12 +5,12 @@
 
 ## Lists
 
-4135 of these 17435 stars are sorted into 32 lists, and a repository can sit in several of them.
+4134 of these 17435 stars are sorted into 32 lists, and a repository can sit in several of them.
 
 | List | Stars | Description |
 | --- | ---: | --- |
 | [🧠 brain](https://github.com/stars/ManUtopiK/lists/brain) | 423 | For me and AI : PKM, knowledge graphs, RAG, Skills, MCP... |
-| [🤖 ai](https://github.com/stars/ManUtopiK/lists/ai) | 972 | All about AI, Agents, Harness, LLM, A2A... |
+| [🤖 ai](https://github.com/stars/ManUtopiK/lists/ai) | 971 | All about AI, Agents, Harness, LLM, A2A... |
 | [🚔 sec](https://github.com/stars/ManUtopiK/lists/sec) | 104 | Security, OSINT... |
 | [📦 nix](https://github.com/stars/ManUtopiK/lists/nix) | 140 | Packaging |
 | [💬 social networks](https://github.com/stars/ManUtopiK/lists/social-networks) | 115 |  |
