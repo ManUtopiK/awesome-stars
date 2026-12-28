@@ -5,7 +5,7 @@
 
 ## Lists
 
-4134 of these 17431 stars are sorted into 32 lists, and a repository can sit in several of them.
+4133 of these 17431 stars are sorted into 32 lists, and a repository can sit in several of them.
 
 | List | Stars | Description |
 | --- | ---: | --- |
@@ -13,7 +13,7 @@
 | [🤖 ai](https://github.com/stars/ManUtopiK/lists/ai) | 970 | All about AI, Agents, Harness, LLM, A2A... |
 | [🚔 sec](https://github.com/stars/ManUtopiK/lists/sec) | 104 | Security, OSINT... |
 | [📦 nix](https://github.com/stars/ManUtopiK/lists/nix) | 140 | Packaging |
-| [💬 social networks](https://github.com/stars/ManUtopiK/lists/social-networks) | 115 |  |
+| [💬 social networks](https://github.com/stars/ManUtopiK/lists/social-networks) | 114 |  |
 | [🔀 git](https://github.com/stars/ManUtopiK/lists/git) | 99 | ... and related version control system tools |
 | [⬇️ md](https://github.com/stars/ManUtopiK/lists/md) | 206 | Related to markdown |
 | [🐧linux](https://github.com/stars/ManUtopiK/lists/linux) | 87 | ... of course |
