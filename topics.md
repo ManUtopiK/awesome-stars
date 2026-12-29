@@ -5,17 +5,18 @@
 
 ## Lists
 
-4133 of these 17431 stars are sorted into 32 lists, and a repository can sit in several of them.
+4137 of these 17440 stars are sorted into 32 lists, and a repository can sit in several of them.
 
 | List | Stars | Description |
 | --- | ---: | --- |
+| [⬇️ md](https://github.com/stars/ManUtopiK/lists/md) | 207 | Related to markdown |
+| [🎛️ ui](https://github.com/stars/ManUtopiK/lists/ui) | 359 | Everything about UI |
+| [🤖 ai](https://github.com/stars/ManUtopiK/lists/ai) | 972 | All about AI, Agents, Harness, LLM, A2A... |
 | [🧠 brain](https://github.com/stars/ManUtopiK/lists/brain) | 423 | For me and AI : PKM, knowledge graphs, RAG, Skills, MCP... |
-| [🤖 ai](https://github.com/stars/ManUtopiK/lists/ai) | 970 | All about AI, Agents, Harness, LLM, A2A... |
 | [🚔 sec](https://github.com/stars/ManUtopiK/lists/sec) | 104 | Security, OSINT... |
 | [📦 nix](https://github.com/stars/ManUtopiK/lists/nix) | 140 | Packaging |
 | [💬 social networks](https://github.com/stars/ManUtopiK/lists/social-networks) | 114 |  |
 | [🔀 git](https://github.com/stars/ManUtopiK/lists/git) | 99 | ... and related version control system tools |
-| [⬇️ md](https://github.com/stars/ManUtopiK/lists/md) | 206 | Related to markdown |
 | [🐧linux](https://github.com/stars/ManUtopiK/lists/linux) | 87 | ... of course |
 | [👓 vue](https://github.com/stars/ManUtopiK/lists/vue) | 192 | .js |
 | [💚 nuxt](https://github.com/stars/ManUtopiK/lists/nuxt) | 405 | Good nuxt packages |
@@ -24,7 +25,6 @@
 | [🦀 rust](https://github.com/stars/ManUtopiK/lists/rust) | 77 | Shiny rust code |
 | [🏗️ infra](https://github.com/stars/ManUtopiK/lists/infra) | 58 | Infra, AdminSys and containerization |
 | [👀 #ToTest](https://github.com/stars/ManUtopiK/lists/totest) | 139 | I need to test this in my spare time... |
-| [🎛️ ui](https://github.com/stars/ManUtopiK/lists/ui) | 358 | Everything about UI |
 | [🗄️ db](https://github.com/stars/ManUtopiK/lists/db) | 222 | All about database |
 | [🗃️ fs](https://github.com/stars/ManUtopiK/lists/fs) | 35 | Related to file system |
 | [📡 api](https://github.com/stars/ManUtopiK/lists/api) | 115 | ... --- ... |
@@ -2083,6 +2083,7 @@
 
 ## android 
 
+- [colonelpanic8/freefall](https://github.com/colonelpanic8/freefall) - Use OpenAI Skydive on Linux (Wayland/X11), Windows and Android. Ask by voice or text, draw click-through hints over apps and control them in real time. Unofficial open-source client built with Rust, K
 - [AChep/keyguard-app](https://github.com/AChep/keyguard-app) - Autofill passwords, sign in with passkeys, authenticate over SSH, and sign Git commits. Works with Bitwarden and KeePass.
 - [avdept/JellyBoxPlayer](https://github.com/avdept/JellyBoxPlayer) - Navidrome, Jellyfin and Emby music player for Android, iOS, macOS, Windows, Linux and Android TV. CarPlay, Android Auto, offline downloads, casting.
 - [InukaAsith/TwinDesk](https://github.com/InukaAsith/TwinDesk) - All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and i
@@ -2179,6 +2180,7 @@
 
 ## angular 
 
+- [zernonia/uispace](https://github.com/zernonia/uispace) - Motion-first UI components for React, Vue, Svelte, Solid, Angular and Web Components. One framework-free core, thin adapters.
 - [uxfront-com/unframework](https://github.com/uxfront-com/unframework) - The compiler that speaks seven frameworks. Write your code once, then compile it to every one of them.
 - [vercel-labs/ui](https://github.com/vercel-labs/ui) - A library of behaviors for agents to build and drive the next generation of user interfaces.
 - [productdevbook/hamur](https://github.com/productdevbook/hamur) - Headless UI components and a full-stack web framework for Bun. One core each, with a thin layer for React, Vue, Svelte, Angular, Solid and HTML.
@@ -2396,6 +2398,7 @@
 
 ## api 
 
+- [pontusab/hyper](https://github.com/pontusab/hyper) - Build high-performance APIs with code you own. A Bun-native TypeScript framework. Add only the components you need, customize the source, and compile your API to a native binary.
 - [made-in-common/forges](https://github.com/made-in-common/forges) - One client, every forge.
 - [go-vikunja/vikunja](https://github.com/go-vikunja/vikunja) - The task manager you actually own.
 - [maypaz/md.page](https://github.com/maypaz/md.page) - Instantly turn Markdown into a shareable web page. Self-hostable open-source engine of md.page.
@@ -3489,6 +3492,7 @@
 
 ## backend 
 
+- [pontusab/hyper](https://github.com/pontusab/hyper) - Build high-performance APIs with code you own. A Bun-native TypeScript framework. Add only the components you need, customize the source, and compile your API to a native binary.
 - [tinbase/tinbase](https://github.com/tinbase/tinbase) - Supabase-compatible backend in a single binary — real Postgres with RLS, no Docker. Works with supabase-js unchanged.
 - [basemulti/basemulti](https://github.com/basemulti/basemulti) - ✨ Connect your database. Get an admin panel in seconds. No cloud. No lock-in.
 - [iii-hq/iii](https://github.com/iii-hq/iii) - Effortlessly compose, extend, observe, discover, and react to every service in real-time for the first time ever.
@@ -7858,6 +7862,7 @@
 
 ## downloader 
 
+- [Arroxy/Arroxy](https://github.com/Arroxy/Arroxy) - Free, open-source downloader for YouTube and thousands of other sites, on Windows, macOS and Linux. Videos, music, pictures, galleries and manga, up to 8K HDR with Dolby audio. Playlists, channels, su
 - [baairon/torlink](https://github.com/baairon/torlink) - 👾 A sleek, zero-setup torrent finder and downloader that lives right in your terminal.
 - [MediaHarbor/mediaharbor](https://github.com/MediaHarbor/mediaharbor) - Cross-platform Media Ripping and Browsing GUI
 - [nexmoe/VidBee](https://github.com/nexmoe/VidBee) - Download video and audio from 1000+ sites, transcribe locally with speaker labels, and summarize, translate, or chat with your media using your preferred AI provider.
@@ -7927,6 +7932,7 @@
 
 ## electron 
 
+- [Arroxy/Arroxy](https://github.com/Arroxy/Arroxy) - Free, open-source downloader for YouTube and thousands of other sites, on Windows, macOS and Linux. Videos, music, pictures, galleries and manga, up to 8K HDR with Dolby audio. Playlists, channels, su
 - [saadkamal/opensky](https://github.com/saadkamal/opensky) - The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.
 - [elie222/rakazo](https://github.com/elie222/rakazo) - Open-source Grok Bot alternative. Choose your own model and sandbox.
 - [Emanuele-web04/synara](https://github.com/Emanuele-web04/synara) - Free, open-source agentic development environment (ADE) for Claude Code, Codex, Cursor and more
@@ -8158,6 +8164,7 @@
 
 ## english 
 
+- [dkaraush/tinyasr](https://github.com/dkaraush/tinyasr) - Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every 
 - [myshell-ai/MeloTTS](https://github.com/myshell-ai/MeloTTS) - High-quality multi-lingual text-to-speech library by MyShell.ai. Support English, Spanish, French, Chinese, Japanese and Korean.
 - [plurals/pluralize](https://github.com/plurals/pluralize) - Pluralize or singularize any word based on a count
 - [javascript-tutorial/en.javascript.info](https://github.com/javascript-tutorial/en.javascript.info) - Modern JavaScript Tutorial
@@ -11631,6 +11638,7 @@
 
 ## http 
 
+- [pontusab/hyper](https://github.com/pontusab/hyper) - Build high-performance APIs with code you own. A Bun-native TypeScript framework. Add only the components you need, customize the source, and compile your API to a native binary.
 - [CrowCpp/Crow](https://github.com/CrowCpp/Crow) - A Fast and Easy to use microframework for the web.
 - [peter-leonov/webhooks-proxy-tunnel](https://github.com/peter-leonov/webhooks-proxy-tunnel) - A simple HTTP proxy tunnel for testing web hooks on developer local machine or in a devcontainer
 - [hyperium/hyper](https://github.com/hyperium/hyper) - An HTTP library for Rust
@@ -13989,6 +13997,7 @@
 
 ## kotlin 
 
+- [colonelpanic8/freefall](https://github.com/colonelpanic8/freefall) - Use OpenAI Skydive on Linux (Wayland/X11), Windows and Android. Ask by voice or text, draw click-through hints over apps and control them in real time. Unofficial open-source client built with Rust, K
 - [AChep/keyguard-app](https://github.com/AChep/keyguard-app) - Autofill passwords, sign in with passkeys, authenticate over SSH, and sign Git commits. Works with Bitwarden and KeePass.
 - [nobodywho-ooo/nobodywho](https://github.com/nobodywho-ooo/nobodywho) - NobodyWho is an inference engine that lets you run LLMs locally and efficiently on any device.
 - [tuanchauict/MonoSketch](https://github.com/tuanchauict/MonoSketch) - An ASCII graph drawing app
@@ -14443,6 +14452,7 @@
 
 ## linux 
 
+- [colonelpanic8/freefall](https://github.com/colonelpanic8/freefall) - Use OpenAI Skydive on Linux (Wayland/X11), Windows and Android. Ask by voice or text, draw click-through hints over apps and control them in real time. Unofficial open-source client built with Rust, K
 - [saadkamal/opensky](https://github.com/saadkamal/opensky) - The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.
 - [agent0ai/tuxee](https://github.com/agent0ai/tuxee) - Tuxee - the most convenient Linux for servers and agents.
 - [expo/exact](https://github.com/expo/exact) - Agent Native, Rust based, high performance way to build apps on web, iOS, macOS, Android, Linux and other platforms.
@@ -19047,6 +19057,7 @@
 
 ## openai 
 
+- [colonelpanic8/freefall](https://github.com/colonelpanic8/freefall) - Use OpenAI Skydive on Linux (Wayland/X11), Windows and Android. Ask by voice or text, draw click-through hints over apps and control them in real time. Unofficial open-source client built with Rust, K
 - [KarpelesLab/teamclaude](https://github.com/KarpelesLab/teamclaude) - Multi-account proxy for Claude Code and Codex: pools Claude Max, ChatGPT/Codex, API-key and third-party backend accounts, and rotates on quota
 - [The-PR-Agent/pr-agent](https://github.com/The-PR-Agent/pr-agent) - 🚀 PR Agent: The Original Open-Source PR Reviewer. This project is not the Qodo free tier.
 - [Arize-ai/phoenix](https://github.com/Arize-ai/phoenix) - AI Observability & Evaluation
@@ -19307,6 +19318,10 @@
 
 ## others 
 
+- [EtienneLescot/refract](https://github.com/EtienneLescot/refract) - One spec, refracted into pure native apps. Check features, interactions and visual consistency across desktop and mobile.
+- [DevModee/BloodVault](https://github.com/DevModee/BloodVault) - Native Windows app for Markdown notes, written in Blood. Opens Obsidian vaults as they are, with backlinks, tags and fast search.
+- [AnaArsonist/ruido](https://github.com/AnaArsonist/ruido) - A signature sound for every site.
+- [PKM-er/obsidian-editing-toolbar](https://github.com/PKM-er/obsidian-editing-toolbar) - An obsidian toolbar plugin, modified from the Cmenu plugin
 - [TPAIagents/public-ai-agents](https://github.com/TPAIagents/public-ai-agents) - Open-source AI agents by domain (finance, HR, education, real estate, software) from Talent Performer.
 - [MiaAI-Lab/omp-persistent-mode](https://github.com/MiaAI-Lab/omp-persistent-mode) - Persistent mode plugin for Oh My Pi (OMP): multi-round execution with parallel read-only specialists, independent review, interruptible waits, and budget controls.
 - [hhru/mattermost-plugin-forgejo](https://github.com/hhru/mattermost-plugin-forgejo) - Forgejo plugin for Mattermost
@@ -29024,6 +29039,7 @@
 
 ## react 
 
+- [zernonia/uispace](https://github.com/zernonia/uispace) - Motion-first UI components for React, Vue, Svelte, Solid, Angular and Web Components. One framework-free core, thin adapters.
 - [kuratlielia/uiarc](https://github.com/kuratlielia/uiarc) - Free, open source React components and blocks with motion built in. Install with the shadcn CLI or copy the code.
 - [uxfront-com/unframework](https://github.com/uxfront-com/unframework) - The compiler that speaks seven frameworks. Write your code once, then compile it to every one of them.
 - [DhruvilChauahan0210/ink-scroll](https://github.com/DhruvilChauahan0210/ink-scroll) - Scroll-driven animation in ~10 KB: draw SVG paths, reveal, pin, parallax, scrub video. MIT, zero deps, native CSS fast path. React, Vue, Svelte, Solid, Angular, Astro.
@@ -30056,6 +30072,7 @@
 
 ## rest-api 
 
+- [pontusab/hyper](https://github.com/pontusab/hyper) - Build high-performance APIs with code you own. A Bun-native TypeScript framework. Add only the components you need, customize the source, and compile your API to a native binary.
 - [corabase/corabase](https://github.com/corabase/corabase) - Open-source backend-as-a-service for Postgres — REST, typed SDK, auth, storage, realtime and row-level security over your own database, with a schema-driven admin panel when you want one.
 - [krotik/eliasdb](https://github.com/krotik/eliasdb) - EliasDB a graph-based database.
 - [trypostit/trypost](https://github.com/trypostit/trypost) - Open-source social media scheduler built for AI agents and the teams behind them. Create, schedule and publish posts to every network through MCP or the REST API, or write them yourself in a composer 
@@ -30214,6 +30231,8 @@
 
 ## rust 
 
+- [dkaraush/tinyasr](https://github.com/dkaraush/tinyasr) - Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every 
+- [colonelpanic8/freefall](https://github.com/colonelpanic8/freefall) - Use OpenAI Skydive on Linux (Wayland/X11), Windows and Android. Ask by voice or text, draw click-through hints over apps and control them in real time. Unofficial open-source client built with Rust, K
 - [grainulation/papers](https://github.com/grainulation/papers) - Research on multi-agent systems.
 - [expo/exact](https://github.com/expo/exact) - Agent Native, Rust based, high performance way to build apps on web, iOS, macOS, Android, Linux and other platforms.
 - [0xff-ai/ael](https://github.com/0xff-ai/ael) - An open, machine-checked representation of a repository's intent, architecture, behavior, and reasoning, bound to source code.
@@ -31375,6 +31394,7 @@
 
 ## server 
 
+- [pontusab/hyper](https://github.com/pontusab/hyper) - Build high-performance APIs with code you own. A Bun-native TypeScript framework. Add only the components you need, customize the source, and compile your API to a native binary.
 - [pgEdge/pgedge-rag-server](https://github.com/pgEdge/pgedge-rag-server) - A simple API server for performing Retrieval-Augmented Generation (RAG) of text based on content from a PostgreSQL database using pgvector.
 - [s00d/sova](https://github.com/s00d/sova) - Express-like HTTP for Rust
 - [pgEdge/pgedge-postgres-mcp](https://github.com/pgEdge/pgedge-postgres-mcp) - pgEdge MCP Server.  A PostgreSQL MCP server with a Natural Language Agent CLI and Web UI.
@@ -32214,6 +32234,7 @@
 
 ## svelte 
 
+- [zernonia/uispace](https://github.com/zernonia/uispace) - Motion-first UI components for React, Vue, Svelte, Solid, Angular and Web Components. One framework-free core, thin adapters.
 - [rootprint/rootprint](https://github.com/rootprint/rootprint) - Open-source, self-hosted logs and traces with full-text search directly on S3-compatible object storage.
 - [uxfront-com/unframework](https://github.com/uxfront-com/unframework) - The compiler that speaks seven frameworks. Write your code once, then compile it to every one of them.
 - [DhruvilChauahan0210/ink-scroll](https://github.com/DhruvilChauahan0210/ink-scroll) - Scroll-driven animation in ~10 KB: draw SVG paths, reveal, pin, parallax, scrub video. MIT, zero deps, native CSS fast path. React, Vue, Svelte, Solid, Angular, Astro.
@@ -33405,6 +33426,7 @@
 
 ## typescript 
 
+- [pontusab/hyper](https://github.com/pontusab/hyper) - Build high-performance APIs with code you own. A Bun-native TypeScript framework. Add only the components you need, customize the source, and compile your API to a native binary.
 - [vuehouse/doclayer](https://github.com/vuehouse/doclayer) - DocLayer - The Smart Content Framework powered by @nuxt
 - [unoctanium/fresh-vue-language](https://github.com/unoctanium/fresh-vue-language) - Basic Vue 3 SFC Language Pack for Fresh Editor – syntect-safe syntax highlighting + Volar LSP
 - [wiedymi/restty](https://github.com/wiedymi/restty) - Powerful, lightweight web terminal. Batteries included. Powered by libghostty-vt, WebGPU, and text-shaper.
@@ -35185,6 +35207,7 @@
 
 ## vue 
 
+- [zernonia/uispace](https://github.com/zernonia/uispace) - Motion-first UI components for React, Vue, Svelte, Solid, Angular and Web Components. One framework-free core, thin adapters.
 - [vuehouse/doclayer](https://github.com/vuehouse/doclayer) - DocLayer - The Smart Content Framework powered by @nuxt
 - [unoctanium/fresh-vue-language](https://github.com/unoctanium/fresh-vue-language) - Basic Vue 3 SFC Language Pack for Fresh Editor – syntect-safe syntax highlighting + Volar LSP
 - [nuxt-ui-templates/shop](https://github.com/nuxt-ui-templates/shop) - Nuxt Shop Template made with Nuxt UI and Shopify.
@@ -37398,6 +37421,7 @@
 
 ## windows 
 
+- [colonelpanic8/freefall](https://github.com/colonelpanic8/freefall) - Use OpenAI Skydive on Linux (Wayland/X11), Windows and Android. Ask by voice or text, draw click-through hints over apps and control them in real time. Unofficial open-source client built with Rust, K
 - [saadkamal/opensky](https://github.com/saadkamal/opensky) - The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.
 - [FrigadeHQ/hob](https://github.com/FrigadeHQ/hob) - An easier way to use AI on your own computer. A free, open-source alternative to Claude and ChatGPT that runs open-weight models like Gemma and gpt-oss locally on Mac, Windows and Linux. Private, and 
 - [FrigadeHQ/yogurt](https://github.com/FrigadeHQ/yogurt) - Private AI meeting notes that stay on your computer. No meeting bot. Free and open source for Mac, Windows and Linux. An alternative to Granola, Otter and Fireflies.

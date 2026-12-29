@@ -5,17 +5,18 @@
 
 ## Lists
 
-4133 of these 17431 stars are sorted into 32 lists, and a repository can sit in several of them.
+4137 of these 17440 stars are sorted into 32 lists, and a repository can sit in several of them.
 
 | List | Stars | Description |
 | --- | ---: | --- |
+| [⬇️ md](https://github.com/stars/ManUtopiK/lists/md) | 207 | Related to markdown |
+| [🎛️ ui](https://github.com/stars/ManUtopiK/lists/ui) | 359 | Everything about UI |
+| [🤖 ai](https://github.com/stars/ManUtopiK/lists/ai) | 972 | All about AI, Agents, Harness, LLM, A2A... |
 | [🧠 brain](https://github.com/stars/ManUtopiK/lists/brain) | 423 | For me and AI : PKM, knowledge graphs, RAG, Skills, MCP... |
-| [🤖 ai](https://github.com/stars/ManUtopiK/lists/ai) | 970 | All about AI, Agents, Harness, LLM, A2A... |
 | [🚔 sec](https://github.com/stars/ManUtopiK/lists/sec) | 104 | Security, OSINT... |
 | [📦 nix](https://github.com/stars/ManUtopiK/lists/nix) | 140 | Packaging |
 | [💬 social networks](https://github.com/stars/ManUtopiK/lists/social-networks) | 114 |  |
 | [🔀 git](https://github.com/stars/ManUtopiK/lists/git) | 99 | ... and related version control system tools |
-| [⬇️ md](https://github.com/stars/ManUtopiK/lists/md) | 206 | Related to markdown |
 | [🐧linux](https://github.com/stars/ManUtopiK/lists/linux) | 87 | ... of course |
 | [👓 vue](https://github.com/stars/ManUtopiK/lists/vue) | 192 | .js |
 | [💚 nuxt](https://github.com/stars/ManUtopiK/lists/nuxt) | 405 | Good nuxt packages |
@@ -24,7 +25,6 @@
 | [🦀 rust](https://github.com/stars/ManUtopiK/lists/rust) | 77 | Shiny rust code |
 | [🏗️ infra](https://github.com/stars/ManUtopiK/lists/infra) | 58 | Infra, AdminSys and containerization |
 | [👀 #ToTest](https://github.com/stars/ManUtopiK/lists/totest) | 139 | I need to test this in my spare time... |
-| [🎛️ ui](https://github.com/stars/ManUtopiK/lists/ui) | 358 | Everything about UI |
 | [🗄️ db](https://github.com/stars/ManUtopiK/lists/db) | 222 | All about database |
 | [🗃️ fs](https://github.com/stars/ManUtopiK/lists/fs) | 35 | Related to file system |
 | [📡 api](https://github.com/stars/ManUtopiK/lists/api) | 115 | ... --- ... |
@@ -1763,6 +1763,7 @@
 
 ## HTML 
 
+- [dkaraush/tinyasr](https://github.com/dkaraush/tinyasr) - Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every 
 - [JPGuillemin/Airdrome](https://github.com/JPGuillemin/Airdrome) - Modern web UI for Subsonic compatible servers
 - [oliviercolas74120/eliott-meunier-catalogue](https://github.com/oliviercolas74120/eliott-meunier-catalogue) - Catalogue visuel des 251 vidéos de la chaîne Eliott Meunier (2019-2026), classées en dix catégories.
 - [lexifina/global-law](https://github.com/lexifina/global-law) - The world's law in git: any provision, any country, any date, and the law that wrote each word.
@@ -9140,6 +9141,7 @@
 
 ## Python 
 
+- [DevModee/BloodVault](https://github.com/DevModee/BloodVault) - Native Windows app for Markdown notes, written in Blood. Opens Obsidian vaults as they are, with backlinks, tags and fast search.
 - [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) - Autonomous Hacking Agent for Red Team
 - [TPAIagents/public-ai-agents](https://github.com/TPAIagents/public-ai-agents) - Open-source AI agents by domain (finance, HR, education, real estate, software) from Talent Performer.
 - [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything) - Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.
@@ -10235,6 +10237,7 @@
 
 ## Rust 
 
+- [colonelpanic8/freefall](https://github.com/colonelpanic8/freefall) - Use OpenAI Skydive on Linux (Wayland/X11), Windows and Android. Ask by voice or text, draw click-through hints over apps and control them in real time. Unofficial open-source client built with Rust, K
 - [anomalyco/rune](https://github.com/anomalyco/rune) - Rune: Native UI framework
 - [portable-markdown/pmd-rs](https://github.com/portable-markdown/pmd-rs) - The reference implementation of Portable Markdown (PMD) in Rust
 - [expo/exact](https://github.com/expo/exact) - Agent Native, Rust based, high performance way to build apps on web, iOS, macOS, Android, Linux and other platforms.
@@ -11602,6 +11605,12 @@
 
 ## TypeScript 
 
+- [EtienneLescot/refract](https://github.com/EtienneLescot/refract) - One spec, refracted into pure native apps. Check features, interactions and visual consistency across desktop and mobile.
+- [zernonia/uispace](https://github.com/zernonia/uispace) - Motion-first UI components for React, Vue, Svelte, Solid, Angular and Web Components. One framework-free core, thin adapters.
+- [pontusab/hyper](https://github.com/pontusab/hyper) - Build high-performance APIs with code you own. A Bun-native TypeScript framework. Add only the components you need, customize the source, and compile your API to a native binary.
+- [AnaArsonist/ruido](https://github.com/AnaArsonist/ruido) - A signature sound for every site.
+- [Arroxy/Arroxy](https://github.com/Arroxy/Arroxy) - Free, open-source downloader for YouTube and thousands of other sites, on Windows, macOS and Linux. Videos, music, pictures, galleries and manga, up to 8K HDR with Dolby audio. Playlists, channels, su
+- [PKM-er/obsidian-editing-toolbar](https://github.com/PKM-er/obsidian-editing-toolbar) - An obsidian toolbar plugin, modified from the Cmenu plugin
 - [arabold/docs-mcp-server](https://github.com/arabold/docs-mcp-server) - Grounded Docs MCP Server: Open-Source Alternative to Context7, Nia, and Ref.Tools
 - [jamie-at-bunny/hopwise](https://github.com/jamie-at-bunny/hopwise) - A course site for one educator. Sell one-off videos or all access subscriptions.
 - [MiaAI-Lab/omp-persistent-mode](https://github.com/MiaAI-Lab/omp-persistent-mode) - Persistent mode plugin for Oh My Pi (OMP): multi-round execution with parallel read-only specialists, independent review, interruptible waits, and budget controls.
