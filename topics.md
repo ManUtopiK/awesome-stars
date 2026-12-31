@@ -5,18 +5,19 @@
 
 ## Lists
 
-4141 of these 17441 stars are sorted into 32 lists, and a repository can sit in several of them.
+4152 of these 17455 stars are sorted into 32 lists, and a repository can sit in several of them.
 
 | List | Stars | Description |
 | --- | ---: | --- |
-| [🔀 git](https://github.com/stars/ManUtopiK/lists/git) | 100 | ... and related version control system tools |
-| [🤖 ai](https://github.com/stars/ManUtopiK/lists/ai) | 974 | All about AI, Agents, Harness, LLM, A2A... |
+| [🧠 brain](https://github.com/stars/ManUtopiK/lists/brain) | 425 | For me and AI : PKM, knowledge graphs, RAG, Skills, MCP... |
+| [🎛️ ui](https://github.com/stars/ManUtopiK/lists/ui) | 361 | Everything about UI |
+| [💬 social networks](https://github.com/stars/ManUtopiK/lists/social-networks) | 116 |  |
+| [🔀 git](https://github.com/stars/ManUtopiK/lists/git) | 101 | ... and related version control system tools |
+| [🤖 ai](https://github.com/stars/ManUtopiK/lists/ai) | 978 | All about AI, Agents, Harness, LLM, A2A... |
+| [🗄️ db](https://github.com/stars/ManUtopiK/lists/db) | 223 | All about database |
+| [🚔 sec](https://github.com/stars/ManUtopiK/lists/sec) | 105 | Security, OSINT... |
 | [⬇️ md](https://github.com/stars/ManUtopiK/lists/md) | 207 | Related to markdown |
-| [🎛️ ui](https://github.com/stars/ManUtopiK/lists/ui) | 359 | Everything about UI |
-| [🧠 brain](https://github.com/stars/ManUtopiK/lists/brain) | 423 | For me and AI : PKM, knowledge graphs, RAG, Skills, MCP... |
-| [🚔 sec](https://github.com/stars/ManUtopiK/lists/sec) | 104 | Security, OSINT... |
 | [📦 nix](https://github.com/stars/ManUtopiK/lists/nix) | 140 | Packaging |
-| [💬 social networks](https://github.com/stars/ManUtopiK/lists/social-networks) | 115 |  |
 | [🐧linux](https://github.com/stars/ManUtopiK/lists/linux) | 87 | ... of course |
 | [👓 vue](https://github.com/stars/ManUtopiK/lists/vue) | 192 | .js |
 | [💚 nuxt](https://github.com/stars/ManUtopiK/lists/nuxt) | 405 | Good nuxt packages |
@@ -25,7 +26,6 @@
 | [🦀 rust](https://github.com/stars/ManUtopiK/lists/rust) | 77 | Shiny rust code |
 | [🏗️ infra](https://github.com/stars/ManUtopiK/lists/infra) | 58 | Infra, AdminSys and containerization |
 | [👀 #ToTest](https://github.com/stars/ManUtopiK/lists/totest) | 139 | I need to test this in my spare time... |
-| [🗄️ db](https://github.com/stars/ManUtopiK/lists/db) | 222 | All about database |
 | [🗃️ fs](https://github.com/stars/ManUtopiK/lists/fs) | 35 | Related to file system |
 | [📡 api](https://github.com/stars/ManUtopiK/lists/api) | 115 | ... --- ... |
 | [🛠️ tools](https://github.com/stars/ManUtopiK/lists/tools) | 221 | Awesome tools |
@@ -946,6 +946,7 @@
 
 ## ai 
 
+- [jumpserver/jumpserver](https://github.com/jumpserver/jumpserver) - JumpServer is an Open-source Privileged Access Management (PAM) platform with AI-powered capabilities, providing DevOps and IT teams a unified workspace to securely access SSH, RDP, Kubernetes, databa
 - [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) - Autonomous Hacking Agent for Red Team
 - [steven2358/awesome-generative-ai](https://github.com/steven2358/awesome-generative-ai) - A curated list of modern Generative Artificial Intelligence projects and services
 - [mattermost/mattermost-plugin-agents](https://github.com/mattermost/mattermost-plugin-agents) - Mattermost Agents plugin supporting multiple LLMs
@@ -1513,6 +1514,7 @@
 
 ## ai-agent 
 
+- [gambit-agent/Gambit](https://github.com/gambit-agent/Gambit) - A fast coding agent for the terminal, written in Blood. Any model, teams of agents, and undo that includes your files.
 - [saadkamal/opensky](https://github.com/saadkamal/opensky) - The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.
 - [abundantbeing/hermes-browser-extension](https://github.com/abundantbeing/hermes-browser-extension) - Browser-native side panel for Hermes Agent — connect web context to your local Hermes runtime.
 - [FrigadeHQ/wainscot](https://github.com/FrigadeHQ/wainscot) - An easier way to use AI on your own computer. A free, open-source alternative to Claude and ChatGPT that runs open-weight models like Gemma and gpt-oss locally on Mac, Windows and Linux. Private, and 
@@ -2088,6 +2090,7 @@
 
 ## android 
 
+- [germondai/trawl](https://github.com/germondai/trawl) - Web scraping engine with apps for macOS, Windows, Linux and Android. CLI, TypeScript SDK, Docker, MCP and a FlareSolverr-compatible API.
 - [colonelpanic8/freefall](https://github.com/colonelpanic8/freefall) - Use OpenAI Skydive on Linux (Wayland/X11), Windows and Android. Ask by voice or text, draw click-through hints over apps and control them in real time. Unofficial open-source client built with Rust, K
 - [AChep/keyguard-app](https://github.com/AChep/keyguard-app) - Autofill passwords, sign in with passkeys, authenticate over SSH, and sign Git commits. Works with Bitwarden and KeePass.
 - [avdept/JellyBoxPlayer](https://github.com/avdept/JellyBoxPlayer) - Navidrome, Jellyfin and Emby music player for Android, iOS, macOS, Windows, Linux and Android TV. CarPlay, Android Auto, offline downloads, casting.
@@ -2733,6 +2736,7 @@
 
 ## automation 
 
+- [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) - A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file
 - [agent0ai/spynel](https://github.com/agent0ai/spynel) - One chat, unlimited AI orchestration.
 - [n8n-io/nod](https://github.com/n8n-io/nod) - Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By 
 - [spacedriveapp/spacebot](https://github.com/spacedriveapp/spacebot) - An AI agent for teams, communities, and multi-user environments.
@@ -4794,6 +4798,8 @@
 
 ## cli 
 
+- [germondai/trawl](https://github.com/germondai/trawl) - Web scraping engine with apps for macOS, Windows, Linux and Android. CLI, TypeScript SDK, Docker, MCP and a FlareSolverr-compatible API.
+- [gambit-agent/Gambit](https://github.com/gambit-agent/Gambit) - A fast coding agent for the terminal, written in Blood. Any model, teams of agents, and undo that includes your files.
 - [guyfedwards/nom](https://github.com/guyfedwards/nom) - RSS reader for the terminal
 - [words-with-agents/is-mcp-ok](https://github.com/words-with-agents/is-mcp-ok) - Checks an MCP server's tools against what each MCP client does with them
 - [49-Agents/49-IDE](https://github.com/49-Agents/49-IDE) - Open-source 2D IDE for managing AI agents in native CLIs, terminal, gits, beads issues, and files across multiple projects and machines. Self-host on a single machine via localhost OR host on a cluste
@@ -5456,6 +5462,7 @@
 
 ## code-review 
 
+- [gambit-agent/Gambit](https://github.com/gambit-agent/Gambit) - A fast coding agent for the terminal, written in Blood. Any model, teams of agents, and undo that includes your files.
 - [The-PR-Agent/pr-agent](https://github.com/The-PR-Agent/pr-agent) - 🚀 PR Agent: The Original Open-Source PR Reviewer. This project is not the Qodo free tier.
 - [harlan-zw/pulld](https://github.com/harlan-zw/pulld) - Open source AI code review for GitHub pull requests, on your own machine. A self-hosted alternative to CodeRabbit and Greptile. MIT licensed, and free on private repos.
 - [vite-hub/drop](https://github.com/vite-hub/drop) - Review what your agent makes. Your agent publishes its plan, page, or app over MCP; you comment on the exact spot, and it publishes the next version. Built with ViteHub.
@@ -6880,6 +6887,7 @@
 
 ## developer-tools 
 
+- [gambit-agent/Gambit](https://github.com/gambit-agent/Gambit) - A fast coding agent for the terminal, written in Blood. Any model, teams of agents, and undo that includes your files.
 - [reloop-labs/reloop](https://github.com/reloop-labs/reloop) - Open-source transactional email API and self-hostable Resend alternative. SMTP, inbound mail, webhooks, and campaigns for developers.
 - [dophq/dopbase](https://github.com/dophq/dopbase) - DevOps secrets base: lightweight, self-hosted secrets manager in a single file
 - [LodyAI/Lody](https://github.com/LodyAI/Lody) - Open-source (Apache-2.0) workspace for Claude Code, Codex, Antigravity & ACP coding agents on desktop & mobile — parallel Git worktrees, local-first sync, and team session sharing.
@@ -7320,6 +7328,7 @@
 
 ## django 
 
+- [jumpserver/jumpserver](https://github.com/jumpserver/jumpserver) - JumpServer is an Open-source Privileged Access Management (PAM) platform with AI-powered capabilities, providing DevOps and IT teams a unified workspace to securely access SSH, RDP, Kubernetes, databa
 - [suitenumerique/drive](https://github.com/suitenumerique/drive) - A collaborative file sharing and document management platform that scales. Built with Django and React.
 - [liqd/adhocracy4](https://github.com/liqd/adhocracy4) - The core library for the e-participation projects by Liquid Democracy
 - [liqd/a4-product](https://github.com/liqd/a4-product) - A modern online participation platform for everyone developed by Liquid Democracy
@@ -7358,6 +7367,7 @@
 
 ## docker 
 
+- [germondai/trawl](https://github.com/germondai/trawl) - Web scraping engine with apps for macOS, Windows, Linux and Android. CLI, TypeScript SDK, Docker, MCP and a FlareSolverr-compatible API.
 - [anchore/syft](https://github.com/anchore/syft) - CLI tool and library for generating a Software Bill of Materials from container images and filesystems
 - [anchore/grype](https://github.com/anchore/grype) - A vulnerability scanner for container images and filesystems
 - [florianjs/ownroot](https://github.com/florianjs/ownroot) - Self-hosted recursive DNS resolver with a dashboard
@@ -8885,6 +8895,7 @@
 
 ## frontend 
 
+- [codingstella/Lightswind-UI-Library](https://github.com/codingstella/Lightswind-UI-Library) - Animated React and Tailwind CSS components, blocks and templates. 340+ components (210+ free, MIT): 3D, WebGL backgrounds, text effects, cursors and liquid glass. Install as source code with the CLI, 
 - [vuehouse/doclayer](https://github.com/vuehouse/doclayer) - DocLayer - The Smart Content Framework powered by @nuxt
 - [oil-oil/oil-ui](https://github.com/oil-oil/oil-ui) - UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. 给 AI Agent 用的 UI 设计 Skill。
 - [njbSaab/njx-css-ui](https://github.com/njbSaab/njx-css-ui) - The simplest CSS library for modern landing pages. Drop in one link — get themes, components, and utility classes instantly.
@@ -13941,6 +13952,7 @@
 
 ## knowledge-graph 
 
+- [zzet/gortex](https://github.com/zzet/gortex) - Fast code graph and code intelligence with real-time updates. Connect code, infrastructure, docs across multiple repositories and worktrees. One local daemon serves Claude Code, Codex, Cursor, and 18 
 - [AgriciDaniel/claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian) - Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude reads, links, and files it into one connected knowledge graph of plain Markdown you own. AI note-taking, personal
 - [liliang-cn/cortexdb](https://github.com/liliang-cn/cortexdb) - Local-first AI agent memory with a knowledge graph, ontology constraints, and traceable reasoning—all in one SQLite file.
 - [StevenBtw/deriva](https://github.com/StevenBtw/deriva) - Deriva uses knowledge graphs, heuristics, and LLMs to automatically derive architecture models from existing software repositories, reducing the manual burden on digital architects.
@@ -14458,6 +14470,7 @@
 
 ## linux 
 
+- [germondai/trawl](https://github.com/germondai/trawl) - Web scraping engine with apps for macOS, Windows, Linux and Android. CLI, TypeScript SDK, Docker, MCP and a FlareSolverr-compatible API.
 - [colonelpanic8/freefall](https://github.com/colonelpanic8/freefall) - Use OpenAI Skydive on Linux (Wayland/X11), Windows and Android. Ask by voice or text, draw click-through hints over apps and control them in real time. Unofficial open-source client built with Rust, K
 - [saadkamal/opensky](https://github.com/saadkamal/opensky) - The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.
 - [agent0ai/tuxee](https://github.com/agent0ai/tuxee) - Tuxee - the most convenient Linux for servers and agents.
@@ -14688,6 +14701,7 @@
 
 ## llm 
 
+- [gambit-agent/Gambit](https://github.com/gambit-agent/Gambit) - A fast coding agent for the terminal, written in Blood. Any model, teams of agents, and undo that includes your files.
 - [arabold/docs-mcp-server](https://github.com/arabold/docs-mcp-server) - Grounded Docs MCP Server: Open-Source Alternative to Context7, Nia, and Ref.Tools
 - [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) - Autonomous Hacking Agent for Red Team
 - [steven2358/awesome-generative-ai](https://github.com/steven2358/awesome-generative-ai) - A curated list of modern Generative Artificial Intelligence projects and services
@@ -15313,6 +15327,7 @@
 
 ## macos 
 
+- [germondai/trawl](https://github.com/germondai/trawl) - Web scraping engine with apps for macOS, Windows, Linux and Android. CLI, TypeScript SDK, Docker, MCP and a FlareSolverr-compatible API.
 - [saadkamal/opensky](https://github.com/saadkamal/opensky) - The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.
 - [expo/exact](https://github.com/expo/exact) - Agent Native, Rust based, high performance way to build apps on web, iOS, macOS, Android, Linux and other platforms.
 - [FrigadeHQ/wainscot](https://github.com/FrigadeHQ/wainscot) - An easier way to use AI on your own computer. A free, open-source alternative to Claude and ChatGPT that runs open-weight models like Gemma and gpt-oss locally on Mac, Windows and Linux. Private, and 
@@ -15982,6 +15997,10 @@
 
 ## mcp 
 
+- [germondai/trawl](https://github.com/germondai/trawl) - Web scraping engine with apps for macOS, Windows, Linux and Android. CLI, TypeScript SDK, Docker, MCP and a FlareSolverr-compatible API.
+- [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) - A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file
+- [gambit-agent/Gambit](https://github.com/gambit-agent/Gambit) - A fast coding agent for the terminal, written in Blood. Any model, teams of agents, and undo that includes your files.
+- [zzet/gortex](https://github.com/zzet/gortex) - Fast code graph and code intelligence with real-time updates. Connect code, infrastructure, docs across multiple repositories and worktrees. One local daemon serves Claude Code, Codex, Cursor, and 18 
 - [arabold/docs-mcp-server](https://github.com/arabold/docs-mcp-server) - Grounded Docs MCP Server: Open-Source Alternative to Context7, Nia, and Ref.Tools
 - [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) - The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.
 - [words-with-agents/is-mcp-ok](https://github.com/words-with-agents/is-mcp-ok) - Checks an MCP server's tools against what each MCP client does with them
@@ -16309,6 +16328,8 @@
 
 ## mcp-server 
 
+- [codingstella/Lightswind-UI-Library](https://github.com/codingstella/Lightswind-UI-Library) - Animated React and Tailwind CSS components, blocks and templates. 340+ components (210+ free, MIT): 3D, WebGL backgrounds, text effects, cursors and liquid glass. Install as source code with the CLI, 
+- [zzet/gortex](https://github.com/zzet/gortex) - Fast code graph and code intelligence with real-time updates. Connect code, infrastructure, docs across multiple repositories and worktrees. One local daemon serves Claude Code, Codex, Cursor, and 18 
 - [words-with-agents/is-mcp-ok](https://github.com/words-with-agents/is-mcp-ok) - Checks an MCP server's tools against what each MCP client does with them
 - [Kumar2421/marlo-self-hosted-ai-cmo](https://github.com/Kumar2421/marlo-self-hosted-ai-cmo) - Open-source AI CMO. Audits your website for search and AI answers, helps you fix it, finds reachable leads, and only calls a fix verified with evidence. Hosted app, self-host and MCP server.
 - [mksglu/context-mode](https://github.com/mksglu/context-mode) - Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemin
@@ -17002,6 +17023,7 @@
 
 ## nextjs 
 
+- [codingstella/Lightswind-UI-Library](https://github.com/codingstella/Lightswind-UI-Library) - Animated React and Tailwind CSS components, blocks and templates. 340+ components (210+ free, MIT): 3D, WebGL backgrounds, text effects, cursors and liquid glass. Install as source code with the CLI, 
 - [Kumar2421/marlo-self-hosted-ai-cmo](https://github.com/Kumar2421/marlo-self-hosted-ai-cmo) - Open-source AI CMO. Audits your website for search and AI answers, helps you fix it, finds reachable leads, and only calls a fix verified with evidence. Hosted app, self-host and MCP server.
 - [reloop-labs/reloop](https://github.com/reloop-labs/reloop) - Open-source transactional email API and self-hostable Resend alternative. SMTP, inbound mail, webhooks, and campaigns for developers.
 - [kuratlielia/uiarc](https://github.com/kuratlielia/uiarc) - Free, open source React components and blocks with motion built in. Install with the shadcn CLI or copy the code.
@@ -19331,6 +19353,14 @@
 
 ## others 
 
+- [jasonkneen/chadcn](https://github.com/jasonkneen/chadcn) - Native and web UI in C++ with Qt 6 and WebAssembly
+- [kritsanan1/post-for-me](https://github.com/kritsanan1/post-for-me) - Integrate social media platforms into your app.
+- [pablospe/worktrunk-sync](https://github.com/pablospe/worktrunk-sync) - wt sync — rebase stacked worktree branches in dependency order
+- [IgorWarzocha/howcode](https://github.com/IgorWarzocha/howcode) - The Pi desktop app you want to use.
+- [pmndre/pine](https://github.com/pmndre/pine) - a reactive harness for agents
+- [UrosNikolic/bloodql](https://github.com/UrosNikolic/bloodql) - The fastest open source database GUI. PostgreSQL, MySQL, SQL Server, SQLite, ClickHouse, Convex, Trino and Cloudflare D1 on macOS and Linux
+- [poteto/noodle](https://github.com/poteto/noodle) - Orchestrate agents using skills
+- [Heman10x-NGU/whisper.blood](https://github.com/Heman10x-NGU/whisper.blood) - Whisper speech-to-text engine in Blood 0.0.22 and Apple Metal. 403 KB binary, 8-lane batched decoding, 3.0x faster than whisper.cpp greedy, zero network access.
 - [EtienneLescot/refract](https://github.com/EtienneLescot/refract) - One spec, refracted into pure native apps. Check features, interactions and visual consistency across desktop and mobile.
 - [DevModee/BloodVault](https://github.com/DevModee/BloodVault) - Native Windows app for Markdown notes, written in Blood. Opens Obsidian vaults as they are, with backlinks, tags and fast search.
 - [AnaArsonist/ruido](https://github.com/AnaArsonist/ruido) - A signature sound for every site.
@@ -28451,6 +28481,7 @@
 
 ## python 
 
+- [jumpserver/jumpserver](https://github.com/jumpserver/jumpserver) - JumpServer is an Open-source Privileged Access Management (PAM) platform with AI-powered capabilities, providing DevOps and IT teams a unified workspace to securely access SSH, RDP, Kubernetes, databa
 - [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything) - Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.
 - [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) - Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.
 - [STARMEXXX/noleash](https://github.com/STARMEXXX/noleash) - The strongest uncensored AI your computer can run. One-command install, works offline, lives in your Telegram and writes posts in your voice.
@@ -29048,6 +29079,7 @@
 
 ## react 
 
+- [codingstella/Lightswind-UI-Library](https://github.com/codingstella/Lightswind-UI-Library) - Animated React and Tailwind CSS components, blocks and templates. 340+ components (210+ free, MIT): 3D, WebGL backgrounds, text effects, cursors and liquid glass. Install as source code with the CLI, 
 - [zernonia/uispace](https://github.com/zernonia/uispace) - Motion-first UI components for React, Vue, Svelte, Solid, Angular and Web Components. One framework-free core, thin adapters.
 - [kuratlielia/uiarc](https://github.com/kuratlielia/uiarc) - Free, open source React components and blocks with motion built in. Install with the shadcn CLI or copy the code.
 - [uxfront-com/unframework](https://github.com/uxfront-com/unframework) - The compiler that speaks seven frameworks. Write your code once, then compile it to every one of them.
@@ -31042,6 +31074,7 @@
 
 ## self-hosted 
 
+- [germondai/trawl](https://github.com/germondai/trawl) - Web scraping engine with apps for macOS, Windows, Linux and Android. CLI, TypeScript SDK, Docker, MCP and a FlareSolverr-compatible API.
 - [davidondrej/cloudroom](https://github.com/davidondrej/cloudroom) - Cloud agents for any harness. Claude Code, Codex, Pi, and OpenCode run in isolated sandboxes, and live sessions move between your Mac and the cloud.
 - [florianjs/ownroot](https://github.com/florianjs/ownroot) - Self-hosted recursive DNS resolver with a dashboard
 - [avdept/JellyBoxPlayer](https://github.com/avdept/JellyBoxPlayer) - Navidrome, Jellyfin and Emby music player for Android, iOS, macOS, Windows, Linux and Android TV. CarPlay, Android Auto, offline downloads, casting.
@@ -32619,6 +32652,7 @@
 
 ## tailwindcss 
 
+- [codingstella/Lightswind-UI-Library](https://github.com/codingstella/Lightswind-UI-Library) - Animated React and Tailwind CSS components, blocks and templates. 340+ components (210+ free, MIT): 3D, WebGL backgrounds, text effects, cursors and liquid glass. Install as source code with the CLI, 
 - [miantiao-me/Slite](https://github.com/miantiao-me/Slite) - ⚡ A Simple, Self-Hosted Link Shortener with Analytics.
 - [kitze/barecn](https://github.com/kitze/barecn) - Zero-React UI primitives. Pure HTML, Tailwind v4, 13 KB. Full shadcn registry support.
 - [directus-labs/agency-os](https://github.com/directus-labs/agency-os) - The open source operating system for digital agencies. Built with Directus and Nuxt.
@@ -32976,6 +33010,8 @@
 
 ## terminal 
 
+- [gambit-agent/Gambit](https://github.com/gambit-agent/Gambit) - A fast coding agent for the terminal, written in Blood. Any model, teams of agents, and undo that includes your files.
+- [jumpserver/jumpserver](https://github.com/jumpserver/jumpserver) - JumpServer is an Open-source Privileged Access Management (PAM) platform with AI-powered capabilities, providing DevOps and IT teams a unified workspace to securely access SSH, RDP, Kubernetes, databa
 - [guyfedwards/nom](https://github.com/guyfedwards/nom) - RSS reader for the terminal
 - [wiedymi/restty](https://github.com/wiedymi/restty) - Powerful, lightweight web terminal. Batteries included. Powered by libghostty-vt, WebGPU, and text-shaper.
 - [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea) - Open-source IDE with a workspace for running coding agents in parallel. Code intelligence, debugger, Git, database and HTTP clients for 60+ languages. Built in Rust for macOS, Windows and Linux.
@@ -33303,6 +33339,7 @@
 
 ## tui 
 
+- [gambit-agent/Gambit](https://github.com/gambit-agent/Gambit) - A fast coding agent for the terminal, written in Blood. Any model, teams of agents, and undo that includes your files.
 - [patriceckhart/zot](https://github.com/patriceckhart/zot) - Yet another coding agent harness, lightweight and written in go.
 - [matthart1983/kernwatch](https://github.com/matthart1983/kernwatch) - Linux kernel diagnostics in your terminal. Investigate scheduling, memory pressure and block I/O. Built with Rust.
 - [pgrundev/pgterm](https://github.com/pgrundev/pgterm) - Modern Postgres Terminal
@@ -33453,6 +33490,8 @@
 
 ## typescript 
 
+- [germondai/trawl](https://github.com/germondai/trawl) - Web scraping engine with apps for macOS, Windows, Linux and Android. CLI, TypeScript SDK, Docker, MCP and a FlareSolverr-compatible API.
+- [codingstella/Lightswind-UI-Library](https://github.com/codingstella/Lightswind-UI-Library) - Animated React and Tailwind CSS components, blocks and templates. 340+ components (210+ free, MIT): 3D, WebGL backgrounds, text effects, cursors and liquid glass. Install as source code with the CLI, 
 - [electric-dragon-80000v/pi-cowboy](https://github.com/electric-dragon-80000v/pi-cowboy) - 🤠 Agent orchestrator for pi. It can manage Codex, Claude Code, pi, and more and handover sessions in between them. It supports Herdr, Herdr App and Rex as a multiplexer backend. Runs subagents isolate
 - [pontusab/hyper](https://github.com/pontusab/hyper) - Build high-performance APIs with code you own.
 - [vuehouse/doclayer](https://github.com/vuehouse/doclayer) - DocLayer - The Smart Content Framework powered by @nuxt
@@ -37482,6 +37521,7 @@
 
 ## windows 
 
+- [germondai/trawl](https://github.com/germondai/trawl) - Web scraping engine with apps for macOS, Windows, Linux and Android. CLI, TypeScript SDK, Docker, MCP and a FlareSolverr-compatible API.
 - [colonelpanic8/freefall](https://github.com/colonelpanic8/freefall) - Use OpenAI Skydive on Linux (Wayland/X11), Windows and Android. Ask by voice or text, draw click-through hints over apps and control them in real time. Unofficial open-source client built with Rust, K
 - [saadkamal/opensky](https://github.com/saadkamal/opensky) - The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.
 - [FrigadeHQ/wainscot](https://github.com/FrigadeHQ/wainscot) - An easier way to use AI on your own computer. A free, open-source alternative to Claude and ChatGPT that runs open-weight models like Gemma and gpt-oss locally on Mac, Windows and Linux. Private, and 

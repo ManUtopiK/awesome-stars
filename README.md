@@ -5,18 +5,19 @@
 
 ## Lists
 
-4141 of these 17441 stars are sorted into 32 lists, and a repository can sit in several of them.
+4152 of these 17455 stars are sorted into 32 lists, and a repository can sit in several of them.
 
 | List | Stars | Description |
 | --- | ---: | --- |
-| [🔀 git](https://github.com/stars/ManUtopiK/lists/git) | 100 | ... and related version control system tools |
-| [🤖 ai](https://github.com/stars/ManUtopiK/lists/ai) | 974 | All about AI, Agents, Harness, LLM, A2A... |
+| [🧠 brain](https://github.com/stars/ManUtopiK/lists/brain) | 425 | For me and AI : PKM, knowledge graphs, RAG, Skills, MCP... |
+| [🎛️ ui](https://github.com/stars/ManUtopiK/lists/ui) | 361 | Everything about UI |
+| [💬 social networks](https://github.com/stars/ManUtopiK/lists/social-networks) | 116 |  |
+| [🔀 git](https://github.com/stars/ManUtopiK/lists/git) | 101 | ... and related version control system tools |
+| [🤖 ai](https://github.com/stars/ManUtopiK/lists/ai) | 978 | All about AI, Agents, Harness, LLM, A2A... |
+| [🗄️ db](https://github.com/stars/ManUtopiK/lists/db) | 223 | All about database |
+| [🚔 sec](https://github.com/stars/ManUtopiK/lists/sec) | 105 | Security, OSINT... |
 | [⬇️ md](https://github.com/stars/ManUtopiK/lists/md) | 207 | Related to markdown |
-| [🎛️ ui](https://github.com/stars/ManUtopiK/lists/ui) | 359 | Everything about UI |
-| [🧠 brain](https://github.com/stars/ManUtopiK/lists/brain) | 423 | For me and AI : PKM, knowledge graphs, RAG, Skills, MCP... |
-| [🚔 sec](https://github.com/stars/ManUtopiK/lists/sec) | 104 | Security, OSINT... |
 | [📦 nix](https://github.com/stars/ManUtopiK/lists/nix) | 140 | Packaging |
-| [💬 social networks](https://github.com/stars/ManUtopiK/lists/social-networks) | 115 |  |
 | [🐧linux](https://github.com/stars/ManUtopiK/lists/linux) | 87 | ... of course |
 | [👓 vue](https://github.com/stars/ManUtopiK/lists/vue) | 192 | .js |
 | [💚 nuxt](https://github.com/stars/ManUtopiK/lists/nuxt) | 405 | Good nuxt packages |
@@ -25,7 +26,6 @@
 | [🦀 rust](https://github.com/stars/ManUtopiK/lists/rust) | 77 | Shiny rust code |
 | [🏗️ infra](https://github.com/stars/ManUtopiK/lists/infra) | 58 | Infra, AdminSys and containerization |
 | [👀 #ToTest](https://github.com/stars/ManUtopiK/lists/totest) | 139 | I need to test this in my spare time... |
-| [🗄️ db](https://github.com/stars/ManUtopiK/lists/db) | 222 | All about database |
 | [🗃️ fs](https://github.com/stars/ManUtopiK/lists/fs) | 35 | Related to file system |
 | [📡 api](https://github.com/stars/ManUtopiK/lists/api) | 115 | ... --- ... |
 | [🛠️ tools](https://github.com/stars/ManUtopiK/lists/tools) | 221 | Awesome tools |
@@ -208,6 +208,7 @@
 
 ## C 
 
+- [UrosNikolic/bloodql](https://github.com/UrosNikolic/bloodql) - The fastest open source database GUI. PostgreSQL, MySQL, SQL Server, SQLite, ClickHouse, Convex, Trino and Cloudflare D1 on macOS and Linux
 - [DevModee/BloodVault](https://github.com/DevModee/BloodVault) - Native Windows app for Markdown notes, written in Blood. Opens Obsidian vaults as they are, with backlinks, tags and fast search.
 - [tarwin/tinyjsapp](https://github.com/tarwin/tinyjsapp) - Build native apps in JS. Backend, frontend. ~5Mb.
 - [MonetDB/MonetDB](https://github.com/MonetDB/MonetDB) - This is the official mirror of the MonetDB Mercurial repository. Please note that we do not accept pull requests on github. The regression test results can be found on the MonetDB Testweb https://www.
@@ -381,6 +382,7 @@
 
 ## C++ 
 
+- [jasonkneen/chadcn](https://github.com/jasonkneen/chadcn) - Native and web UI in C++ with Qt 6 and WebAssembly
 - [noctalia-dev/luciole](https://github.com/noctalia-dev/luciole) - A smooth, native Wayland file manager. Fast previews, tabs, split view and Miller columns.
 - [Niko1221/Strata](https://github.com/Niko1221/Strata) - Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
 - [vercel-labs/screen-relay](https://github.com/vercel-labs/screen-relay) - Upto 120 fps, low latency desktop streaming for humans and AI agents
@@ -998,6 +1000,8 @@
 
 ## Go 
 
+- [poteto/noodle](https://github.com/poteto/noodle) - Orchestrate agents using skills
+- [zzet/gortex](https://github.com/zzet/gortex) - Fast code graph and code intelligence with real-time updates. Connect code, infrastructure, docs across multiple repositories and worktrees. One local daemon serves Claude Code, Codex, Cursor, and 18 
 - [nivis-project/nivis](https://github.com/nivis-project/nivis) - Terraform resources as Nix values.
 - [hhru/mattermost-plugin-forgejo](https://github.com/hhru/mattermost-plugin-forgejo) - Forgejo plugin for Mattermost
 - [mattermost/mattermost-plugin-agents](https://github.com/mattermost/mattermost-plugin-agents) - Mattermost Agents plugin supporting multiple LLMs
@@ -2329,6 +2333,7 @@
 
 ## JavaScript 
 
+- [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) - A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file
 - [saadkamal/opensky](https://github.com/saadkamal/opensky) - The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.
 - [agent0ai/tuxee](https://github.com/agent0ai/tuxee) - Tuxee - the most convenient Linux for servers and agents.
 - [JunsyG92/aska](https://github.com/JunsyG92/aska) - 
@@ -7622,6 +7627,7 @@
 
 ## Others 
 
+- [gambit-agent/Gambit](https://github.com/gambit-agent/Gambit) - A fast coding agent for the terminal, written in Blood. Any model, teams of agents, and undo that includes your files.
 - [rothgar/awesome-tmux](https://github.com/rothgar/awesome-tmux) - A list of awesome resources for tmux
 - [steven2358/awesome-generative-ai](https://github.com/steven2358/awesome-generative-ai) - A curated list of modern Generative Artificial Intelligence projects and services
 - [portable-markdown/spec](https://github.com/portable-markdown/spec) - The specification of Portable Markdown (PMD), a document format in one text file
@@ -9144,6 +9150,8 @@
 
 ## Python 
 
+- [Heman10x-NGU/whisper.blood](https://github.com/Heman10x-NGU/whisper.blood) - Whisper speech-to-text engine in Blood 0.0.22 and Apple Metal. 403 KB binary, 8-lane batched decoding, 3.0x faster than whisper.cpp greedy, zero network access.
+- [jumpserver/jumpserver](https://github.com/jumpserver/jumpserver) - JumpServer is an Open-source Privileged Access Management (PAM) platform with AI-powered capabilities, providing DevOps and IT teams a unified workspace to securely access SSH, RDP, Kubernetes, databa
 - [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) - Autonomous Hacking Agent for Red Team
 - [TPAIagents/public-ai-agents](https://github.com/TPAIagents/public-ai-agents) - Open-source AI agents by domain (finance, HR, education, real estate, software) from Talent Performer.
 - [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything) - Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.
@@ -10237,6 +10245,7 @@
 
 ## Rust 
 
+- [pablospe/worktrunk-sync](https://github.com/pablospe/worktrunk-sync) - wt sync — rebase stacked worktree branches in dependency order
 - [j178/prek](https://github.com/j178/prek) - ⚡ A fast Git hook manager written in Rust, designed as a drop-in alternative to pre-commit, reimagined.
 - [colonelpanic8/freefall](https://github.com/colonelpanic8/freefall) - Use OpenAI Skydive on Linux (Wayland/X11), Windows and Android. Ask by voice or text, draw click-through hints over apps and control them in real time. Unofficial open-source client built with Rust, K
 - [anomalyco/rune](https://github.com/anomalyco/rune) - Rune: Native UI framework
@@ -11607,6 +11616,11 @@
 
 ## TypeScript 
 
+- [germondai/trawl](https://github.com/germondai/trawl) - Web scraping engine with apps for macOS, Windows, Linux and Android. CLI, TypeScript SDK, Docker, MCP and a FlareSolverr-compatible API.
+- [kritsanan1/post-for-me](https://github.com/kritsanan1/post-for-me) - Integrate social media platforms into your app.
+- [IgorWarzocha/howcode](https://github.com/IgorWarzocha/howcode) - The Pi desktop app you want to use.
+- [pmndre/pine](https://github.com/pmndre/pine) - a reactive harness for agents
+- [codingstella/Lightswind-UI-Library](https://github.com/codingstella/Lightswind-UI-Library) - Animated React and Tailwind CSS components, blocks and templates. 340+ components (210+ free, MIT): 3D, WebGL backgrounds, text effects, cursors and liquid glass. Install as source code with the CLI, 
 - [electric-dragon-80000v/pi-cowboy](https://github.com/electric-dragon-80000v/pi-cowboy) - 🤠 Agent orchestrator for pi. It can manage Codex, Claude Code, pi, and more and handover sessions in between them. It supports Herdr, Herdr App and Rex as a multiplexer backend. Runs subagents isolate
 - [davidondrej/cloudroom](https://github.com/davidondrej/cloudroom) - Cloud agents for any harness. Claude Code, Codex, Pi, and OpenCode run in isolated sandboxes, and live sessions move between your Mac and the cloud.
 - [EtienneLescot/refract](https://github.com/EtienneLescot/refract) - One spec, refracted into pure native apps. Check features, interactions and visual consistency across desktop and mobile.
